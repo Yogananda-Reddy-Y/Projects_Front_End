@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nationality Prediction</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+
+</head>
+<body>
+    <div class="mobile-phone">
+        <div class="mockup-phone">
+            <div class="mockup-phone-camera"></div>
+            <div class="mockup-phone-display text-white grid place-content-center">
+                <div class="search-heading">
+                    <p>Estimate the Nationality of a Name</p>
+                </div>
+                <div class="search-container">
+                    <input type="text" id="person_name" placeholder="Enter Your Name">
+                    <button type="button" class="predict_button" onclick="getNationalPredication()">Predict</button>
+                </div>
+                
+                <div class="result_div">
+                    <div class="">
+                        <p>Your Name : </p> <p id="name" class="result">ABC</p>
+                    </div>
+                    <div class="">
+                        <p>Total Count : </p> <p id="count" class="result">20000</p>
+                    </div>
+                    <div class="">
+                        <p>Countries : </p> <p id="countries" class="result">1 . India</p>
+                    </div>
+                    
+                </div>
+                
+                <u class="a_class_heading">Our Services : </u>
+                <div class="flex">
+                    <div class="list_nav">
+                        <div><a class="a_class" href="index.html">Age Prediction</a></div>
+                        <div><a class="a_class" href="gender.html">Gender Prediction</a></div>
+                        <div><a class="a_class" href="nationality.html">Nationality Prediction</a></div>
+                        <div><a class="a_class" href="chunkjokes.html">Chuck Norris Jokes</a></div>
+                    </div>
+                    <div class="list_nav">
+                        <div><a class="a_class" href="ipaddress.html">Find IP</a></div>
+                        <div><a class="a_class" href="advice.html">Advice</a></div>
+                        <div><a class="a_class" href="factcats.html">Facts About Cats</a></div>
+                        <div><a class="a_class" href="randomjokes.html">Random Jokes</a></div>
+                    </div>
+                </div>
+                <div>
+                    <p class="terms">
+                        Note : Some predictions may be different. This is for entertainment purposes only.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="./app.js"></script>
+</body>
+</html>

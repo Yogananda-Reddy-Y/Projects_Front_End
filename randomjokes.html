@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Jokes</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+
+</head>
+<body onload="getRandomJokes();">
+    <div class="mobile-phone">
+        <div class="mockup-phone">
+            <div class="mockup-phone-camera"></div>
+            <div class="mockup-phone-display text-white grid place-content-center">
+                <div class="jokes_search-heading">
+                    <p>Facts Abount Cat's</p>
+                    <img src="https://cdn.wallpapersafari.com/20/74/j6ChSB.jpg" alt="">
+                </div>
+
+                <div class="advice_result_data_div">
+                    <div class="flex">
+                        <p>Category : </p><p id="jokes_category"></p>
+                    </div>
+                </div>
+
+                <div class="advice_result_data_div">
+                    <p class="advice_result_div" id="result_data"></p>
+                    <p class="advice_result_div" id="result_data_second"></p>
+                </div>
+
+                <div class="adive-search-container">
+                    <button type="button" class="predict_button" onclick="getRandomJokes()">Next</button>
+                </div>
+                
+                <u class="a_class_heading">Our Services : </u>
+                <div class="flex">
+                    <div class="list_nav">
+                        <div><a class="a_class" href="index.html">Age Prediction</a></div>
+                        <div><a class="a_class" href="gender.html">Gender Prediction</a></div>
+                        <div><a class="a_class" href="nationality.html">Nationality Prediction</a></div>
+                        <div><a class="a_class" href="chunkjokes.html">Chuck Norris Jokes</a></div>
+                    </div>
+                    <div class="list_nav">
+                        <div><a class="a_class" href="ipaddress.html">Find IP</a></div>
+                        <div><a class="a_class" href="advice.html">Advice</a></div>
+                        <div><a class="a_class" href="factcats.html">Facts About Cats</a></div>
+                        <div><a class="a_class" href="randomjokes.html">Random Jokes</a></div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="./app.js"></script>
+</body>
+</html>
